@@ -1,0 +1,10 @@
+{
+  "project_name": "final-counter",
+  "description": "Counter app for E2E test",
+  "features": [
+    "Increment/decrement",
+    "Reset button",
+    "Dark theme"
+  ],
+  "ready_to_build": true
+}
